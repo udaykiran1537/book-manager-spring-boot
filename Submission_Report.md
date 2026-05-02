@@ -51,4 +51,4 @@ erDiagram
 - **Dependencies Versioning**: Aligning the correct `spring-boot-starter-web` and `tomcat-embed-jasper` versions to work with Java 21 was solved by relying on the standard Spring Boot BOM.
 
 ### 5. GitHub URL
-**[GitHub Repository URL will be updated here]**
+**[https://github.com/udaykiran1537/book-manager-spring-boot](https://github.com/udaykiran1537/book-manager-spring-boot)**
